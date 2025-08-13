@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
     taskItem.innerHTML = `
       <span><strong>${taskText}</strong><br> ${taskTime} | 
        ${taskDate}</span>
-      <button class="delete-btn">delete</button>
+      <button class="delete-btn">delete..</button>
     `;
 
     taskList.appendChild(taskItem);
